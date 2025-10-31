@@ -1,0 +1,10 @@
+<igx-data-chart width="800px" height="500px" name="Chart" #chart>
+      <igx-category-x-axis name="xAxis" #xAxis label="label"
+            [dataSource]="data" interval="1">
+      </igx-category-x-axis>
+      <igx-numeric-y-axis name="yAxis" minimumValue="0" interval="10" #yAxis>
+      </igx-numeric-y-axis>
+      <igx-column-series name="ColumnSeries1" #columnSeries1 [xAxis]="xAxis" [yAxis]="yAxis" valueMemberPath="value1"
+            [dataSource]="data" [brush]="gradientBrush" [outline]="gradientBrush">
+      </igx-column-series>
+</igx-data-chart>
